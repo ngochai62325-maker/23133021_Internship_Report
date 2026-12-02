@@ -1,59 +1,30 @@
 ---
 title: "Worklog Tuần 9"
-date: 2024-01-01
+date: 2026-12-01
 weight: 1
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 9:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Hoàn thiện nội dung, sơ đồ kiến trúc và đăng bài blog kỹ thuật về AWS IAM Role & STS AssumeRole lên cộng đồng AWS Study Group.
+* Tự thực hành kiểm chứng cơ chế cấp quyền tạm thời (`sts:AssumeRole`), phòng chống lỗi Confused Deputy (`sts:ExternalId`) và nguyên tắc Least Privilege trên AWS.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | *(Chưa cập nhật)* | 30/11/2026 | 30/11/2026 | |
+| 3 | - Rà soát, biên tập và hoàn thiện bài blog kỹ thuật **"AWS IAM Role & STS AssumeRole: Cấp quyền tạm thời sao cho đúng và tránh lỗi Confused Deputy"** (tối ưu bố cục đọc trên Facebook, bổ sung ví dụ JSON `Condition` với `sts:ExternalId`) <br> - Thiết kế lại sơ đồ kiến trúc Cross-Account `AssumeRole` trên draw.io theo chuẩn AWS Architecture Icons (`EC2`, `AWS STS`, `IAM Role`, `Amazon S3`, `Trust Policy`, `Permissions Policy`) và xuất ảnh PNG nền trắng <br> - **Thực hành kiểm chứng trên AWS (Lambda + IAM + STS + S3):** <br>&emsp; + Tạo S3 bucket chứa file `test.txt` và tạo `DemoAuditRole` (Permissions Policy chỉ cấp `s3:GetObject`, Trust Policy ràng buộc `sts:ExternalId`) <br>&emsp; + Tạo hàm AWS Lambda (Python 3.12), cấu hình timeout 15s và cấp quyền `sts:AssumeRole` cho Lambda Execution Role <br>&emsp; + Chạy kiểm thử đủ 4 kịch bản: thiếu `ExternalId` bị `AccessDenied`; đúng `ExternalId` nhận temporary credentials (thời hạn 1 giờ); `s3:GetObject` thành công; `s3:DeleteObject` bị `AccessDenied` (Least Privilege) <br>&emsp; + Dọn dẹp tài nguyên sau khi kiểm thử <br> - Định dạng và đăng bài blog kèm sơ đồ kiến trúc lên nhóm cộng đồng **AWS Study Group** | 01/12/2026 | 01/12/2026 | <https://docs.aws.amazon.com/IAM/latest/UserGuide/confused-deputy.html> <br> <https://docs.aws.amazon.com/STS/latest/APIReference/API_AssumeRole.html> <br> <https://www.facebook.com/groups/awsstudygroupfcj> |
+| 4 | *(Chưa cập nhật)* | 02/12/2026 | 02/12/2026 | |
+| 5 | *(Chưa cập nhật)* | 03/12/2026 | 03/12/2026 | |
+| 6 | *(Chưa cập nhật)* | 04/12/2026 | 04/12/2026 | |
 
 ### Kết quả đạt được tuần 9:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Hoàn thiện và đăng tải bài blog kỹ thuật về **AWS IAM Role, AWS STS (`sts:AssumeRole`) và phòng chống lỗ hổng Confused Deputy** lên nhóm cộng đồng AWS Study Group.
+* Chuẩn hóa được sơ đồ kiến trúc Cross-Account `AssumeRole` trên draw.io theo đúng quy chuẩn AWS Architecture Icons (nét icon trắng, khung AWS Account chuẩn, luồng mũi tên rõ ràng).
+* Tự thực hành và kiểm chứng thành công trên AWS bằng AWS Lambda + Python (`boto3`):
+  * Thiếu `sts:ExternalId` → bị chặn (`AccessDenied`).
+  * Truyền đúng `sts:ExternalId` → nhận bộ temporary credentials có thời hạn 1 giờ.
+  * Truy cập S3 bằng temporary credentials: `s3:GetObject` thành công, `s3:DeleteObject` bị từ chối (`AccessDenied`) đúng theo nguyên tắc Least Privilege.
