@@ -1,16 +1,11 @@
 ---
 title: "Internship Report"
-date: 2024-01-01
+date: 2026-10-05
 weight: 1
 chapter: false
 ---
 
-    
 # Internship Report
-
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
 
 ### Student Information:
 &emsp; **Full Name:** Nguyen Ngoc Hai
@@ -29,7 +24,7 @@ chapter: false
 
 &emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Internship Duration:** From 1/10/2026 to 31/12/2026
+&emsp; **Internship Duration:** From 01/10/2026 to 01/01/2027
 
 ![Your profile picture](/images/avatar.png)
 

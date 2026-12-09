@@ -1,58 +1,28 @@
 ---
 title: "Worklog Tuần 6"
-date: 2024-01-01
+date: 2026-11-09
 weight: 6
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 6:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Tìm hiểu các dịch vụ Serverless phục vụ thu thập và xử lý dữ liệu: **AWS Lambda**, **EventBridge Scheduler**, **SQS/DLQ** và **SSM Parameter Store**.
+* Nắm quy trình phân vùng S3, **AWS Glue**, **Amazon Athena** và **Amazon QuickSight** trong kiến trúc Data Lakehouse.
+* Thực hành thiết kế luồng thu thập dữ liệu định kỳ (scheduled ingestion) và tối ưu định dạng lưu trữ trên Amazon S3.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Học **AWS Lambda** & mô hình Event-driven trên Skill Builder: <br>&emsp; + Viết handler Python (`boto3`), cấu hình Execution Role, timeout và memory <br>&emsp; + Đọc log thực thi Lambda trên Amazon CloudWatch | 09/11/2026 | 09/11/2026 | <https://docs.aws.amazon.com/lambda/latest/dg/lambda-python.html> <br> <https://skillbuilder.aws/> |
+| 3 | - Tìm hiểu **Amazon EventBridge Scheduler** (trigger định kỳ theo giờ), **Amazon SQS + Dead-Letter Queue (DLQ)** để đệm dữ liệu chống mất gói khi lỗi <br> - Thực hành lưu API Key an toàn bằng **AWS Systems Manager (SSM) Parameter Store** (`SecureString`) thay cho hard-code trong mã nguồn | 10/11/2026 | 10/11/2026 | <https://docs.aws.amazon.com/scheduler/latest/UserGuide/what-is-scheduler.html> <br> <https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-parameter-store.html> |
+| 4 | - Tìm hiểu **Amazon S3 Partitioning** (`year=/month=/day=`), **AWS Glue Data Catalog / ETL**, **Amazon Athena** và **Amazon QuickSight** <br> - Xem lại các hướng dẫn mẫu trong mục Data & Analytics trên Cloud Journey | 11/11/2026 | 11/11/2026 | <https://cloudjourney.awsfcaj.com/6-dataandanalytic/> <br> <https://docs.aws.amazon.com/athena/latest/ug/partitions.html> |
+| 5 | - Tìm hiểu kiến trúc **Medallion (Bronze – Silver – Gold)** và các mẫu thiết kế Data Lakehouse Serverless trên AWS <br> - Nghiên cứu cách tổ chức thư mục, định dạng Parquet/JSON và tối ưu chi phí truy vấn với Amazon Athena | 12/11/2026 | 12/11/2026 | <https://docs.aws.amazon.com/decision-guides/latest/decision-guides/analytics-on-aws-how-to-choose.html> <br> <https://docs.aws.amazon.com/athena/latest/ug/columnar-storage.html> |
+| 6 | - Thực hành gọi REST API bằng Python (`requests` / `urllib`) kết hợp `boto3` để tải dữ liệu JSON lên Amazon S3 <br> - Tìm hiểu xử lý giới hạn tần suất gọi API (rate-limit), retry với exponential backoff và đồng bộ múi giờ (`UTC+7`) | 13/11/2026 | 13/11/2026 | <https://docs.aws.amazon.com/boto3/latest/reference/services/s3.html> <br> <https://docs.aws.amazon.com/sdkref/latest/guide/feature-retry-behavior.html> |
 
 ### Kết quả đạt được tuần 6:
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Nắm vững cách kết hợp EventBridge Scheduler, Lambda, SSM Parameter Store và SQS/DLQ cho bài toán thu thập dữ liệu định kỳ.
+* Hiểu rõ cách tổ chức kiến trúc Data Lakehouse theo mô hình nhiều tầng và tối ưu lưu trữ phân vùng trên S3.
+* Thực hành thành công quy trình thu thập dữ liệu từ API bên ngoài, xử lý retry/rate-limit và ghi dữ liệu lên Amazon S3 bằng Python.

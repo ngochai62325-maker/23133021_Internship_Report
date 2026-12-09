@@ -1,125 +1,40 @@
 ---
 title: "Event 1"
-date: 2024-01-01
+date: 2026-09-29
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+# AWS Cloud & AI Day Hanoi – Watch Party
 
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+### Thông tin chung
 
-### Mục Đích Của Sự Kiện
+* **Thời gian:** Thứ Ba, ngày 29/09/2026 (09:00 – 17:00)
+* **Địa điểm:** Tầng 26, tòa nhà Bitexco Financial Tower, số 02 đường Hải Triều, phường Sài Gòn, TP. Hồ Chí Minh
+* **Vai trò tham gia:** Người tham dự
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+### Nội dung chính tiếp thu
 
-### Danh Sách Diễn Giả
+#### 1. Toàn cảnh Cloud & AI trong doanh nghiệp (Opening Keynote)
+* Buổi đầu tiên lên văn phòng AWS Việt Nam, mình được tham gia Watch Party theo dõi trực tuyến sự kiện **AWS Cloud & AI Day** diễn ra tại Hà Nội.
+* Phiên khai mạc phác họa bức tranh doanh nghiệp Việt Nam chuyển dịch lên đám mây và đưa AI vào quy trình vận hành thực tế: hạ tầng Cloud đóng vai trò nền móng, còn hiệu quả của AI phụ thuộc trực tiếp vào mức độ sẵn sàng của dữ liệu và năng lực phối hợp của đội ngũ kỹ thuật.
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+#### 2. `Agentic AI` & Vòng đời phát triển phần mềm `AI-DLC`
+* Các phiên chuyên đề về `Agentic AI` và câu chuyện chuyển đổi quy trình phát triển phần mềm tại doanh nghiệp (như trường hợp của TCBS) cho thấy AI không chỉ dừng ở mức gợi ý từng dòng code mà đang tham gia xuyên suốt từ đặc tả, triển khai đến kiểm thử.
+* Mình ghi nhận cách tiếp cận **Spec-driven Development** (phát triển dựa trên đặc tả rõ ràng) kết hợp công cụ **Kiro** và phương pháp **Property-based Testing** để ràng buộc đầu ra của phần mềm theo các điều kiện bất biến thay vì chỉ viết vài test case rời rạc.
+* Phiên bàn về các sai lầm cần tránh (anti-patterns) trong `AI-Driven Development Lifecycle (AI-DLC)` nhấn mạnh rủi ro từ **hallucination** cũng như các vấn đề vận hành như **Token Creep**, **Model Drift** và **Uncached Calls**. Điểm mình tâm đắc là tốc độ sinh code cao chỉ có giá trị khi đi kèm đặc tả chặt chẽ và lớp kiểm thử tự động đáng tin cậy.
 
-### Nội Dung Nổi Bật
+#### 3. Kết nối ngữ cảnh, Bảo mật chủ động & Phân tích sự cố
+* Phiên về **MCP Server** giới thiệu cách mở rộng ngữ cảnh cho trợ lý lập trình AI thông qua **AWS MCP Server** và **AWS Toolkit**, kết nối tới **Knowledge Base**, **Vector Database** và **Graph Database** để truy xuất tri thức nội bộ có kiểm soát phân quyền.
+* Ở khía cạnh bảo mật và vận hành, **AWS Security Agent** minh họa hướng đưa bảo mật vào sớm ngay từ khâu thiết kế thông qua **Threat Modeling** và rà soát toàn bộ mã nguồn (full-repository code review), trong khi các phiên cuối ngày giới thiệu hướng ứng dụng AI hỗ trợ **Root Cause Analysis (RCA)** nhằm rút ngắn thời gian khoanh vùng sự cố trên hệ thống.
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+### Hình ảnh tham dự
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+![AWS Cloud & AI Day Hanoi – Watch Party](/images/4-Event/event-2026-09-29.jpg)
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+### Bài học rút ra
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
-
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
-
-#### Domain-Driven Design (DDD)
-
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
-
-#### Event-Driven Architecture
-
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
-
-#### Amazon Q Developer
-
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
-
-### Những Gì Học Được
-
-#### Tư Duy Thiết Kế
-
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
-
-#### Kiến Trúc Kỹ Thuật
-
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
-
-#### Chiến Lược Hiện Đại Hóa
-
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
-
-### Ứng Dụng Vào Công Việc
-
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
-
-### Trải nghiệm trong event
-
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
-
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
-
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
-
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
-
-#### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
-
-#### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
-
-#### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+* Ngày đầu tiên đặt chân tới tầng 26 Bitexco trùng đúng sự kiện thường niên lớn của AWS giúp mình hình dung rõ hệ sinh thái Cloud & AI thực tế cũng như không khí cởi mở tại văn phòng.
+* Dưới góc độ một sinh viên ngành **Kỹ thuật Dữ liệu**, bài học rõ nhất với mình là các công cụ AI hay `MCP Server` chỉ hoạt động chính xác khi đứng sau là kho dữ liệu sạch, schema rõ ràng và cơ chế kiểm soát quyền truy cập nghiêm ngặt.
+* Việc kết nối sớm với các anh chị hướng dẫn và các bạn thực tập sinh cùng đợt tại Watch Party cũng tạo bước đệm thuận lợi cho hành trình 12 tuần tại FCAJ.

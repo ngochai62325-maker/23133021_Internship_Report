@@ -1,59 +1,28 @@
 ---
 title: "Worklog Tuần 2"
-date: 2024-01-01
+date: 2026-10-12
 weight: 2
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 2:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Nắm kiến thức cốt lõi và thực hành với **Amazon EC2**, **VPC Networking** và **Amazon S3**.
+* Hiểu kiến trúc hạ tầng toàn cầu của AWS (**Going Global** — Region, Availability Zone, Edge Location).
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Học **EC2 – Module 2** (Instance Types, AMI, EBS, Key Pair) <br> - **Thực hành:** Khởi tạo EC2 instance trên Console, cấu hình Security Group mở cổng SSH (22) theo IP cá nhân và kết nối SSH thành công | 12/10/2026 | 12/10/2026 | <https://000004.awsfcaj.com> <br> <https://skillbuilder.aws/> |
+| 3 | - Học bài **Exploring Compute Services** trên Skill Builder (phân biệt EC2, AWS Lambda và dịch vụ container) <br> - Nhận **$10 AWS Credit** từ chương trình AWS Builder Center | 13/10/2026 | 13/10/2026 | <https://skillbuilder.aws/> |
+| 4 | - Học **Module 4 – Going Global**: <br>&emsp; + AWS Global Infrastructure & tiêu chí chọn Region (độ trễ, chi phí, tuân thủ dữ liệu) <br>&emsp; + Availability Zones, Edge Locations & Infrastructure and Automation <br> - Lên văn phòng Bitexco **hỗ trợ xếp ghế** chuẩn bị không gian sự kiện <br> - Nhận và kích hoạt **AWS Skill Builder Annual Subscription** để mở khóa thêm các khóa học và bài lab thực hành | 14/10/2026 | 14/10/2026 | <https://skillbuilder.aws/> <br> <https://docs.aws.amazon.com/whitepapers/latest/aws-overview/global-infrastructure.html> |
+| 5 | - Học **Networking Essentials with Amazon VPC**: CIDR, Public/Private Subnet, Internet Gateway, Route Table <br> - Phân biệt **Security Group** (stateful) và **Network ACL** (stateless) qua bài lab trên Cloud Journey | 15/10/2026 | 15/10/2026 | <https://000003.awsfcaj.com> |
+| 6 | - Học **Storage** trên AWS (Amazon S3, EBS, EFS, các Storage Classes và Versioning của S3) <br> - **Thực hành:** Tạo S3 bucket, upload file thử nghiệm và cấu hình Static Website Hosting cơ bản; xóa tài nguyên lab sau khi test xong | 16/10/2026 | 16/10/2026 | <https://000057.awsfcaj.com> |
 
 ### Kết quả đạt được tuần 2:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Tự khởi tạo, kết nối SSH và dọn dẹp được EC2 instance kèm EBS volume đúng chuẩn, không để sót tài nguyên chạy ngầm.
+* Hiểu cách phân chia Public/Private Subnet, Route Table và vai trò của Security Group trong Amazon VPC.
+* Biết cách chọn AWS Region phù hợp cho từng bài toán và phân biệt các dịch vụ lưu trữ S3, EBS, EFS.
+* Nhận **$10 AWS Credit** (`13/10/2026`) và kích hoạt thành công **AWS Skill Builder Annual Subscription** (`14/10/2026`) phục vụ quá trình học tập và làm lab.

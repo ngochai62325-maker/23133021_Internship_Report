@@ -1,57 +1,28 @@
 ---
 title: "Week 5 Worklog"
-date: 2024-01-01
+date: 2026-11-02
 weight: 5
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 5 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Complete all hands-on labs and earn the **AWS Cloud Quest: Cloud Practitioner** badge.
+* Maintain activity streaks and earn community badges on **AWS Builder Center**.
+* Shift focus toward **Data & Analytics / Serverless** architectures to prepare for the capstone Workshop project.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 2 | - Continued **AWS Cloud Quest: Cloud Practitioner** assignments (Security, Databases in Practice, Auto Scaling) <br> - Took notes on common pitfalls when configuring Security Group rules and IAM Policies in labs | 11/02/2026 | 11/02/2026 | <https://skillbuilder.aws/> |
+| 3 | - Completed the remaining Cloud Quest labs (NoSQL Database, Connecting VPCs, File Systems & Monitoring) <br> - Reviewed core AWS concepts ahead of the final quest assessment | 11/03/2026 | 11/03/2026 | <https://skillbuilder.aws/> |
+| 4 | - Maintained activity streaks on **AWS Builder Center** (7-day and 30-day community badges) | 11/04/2026 | 11/04/2026 | <https://builder.aws.com/> |
+| 5 | - Passed the final assessment and earned the **AWS Cloud Quest: Cloud Practitioner – Training Badge** on Credly (issued 11/05/2026) | 11/05/2026 | 11/05/2026 | <https://www.credly.com/badges/1ca5e70e-210c-4c12-88b9-279f24cce92e/public_url> |
+| 6 | - Started studying **Data & Analytics** on Cloud Journey and AWS Skill Builder <br> - Read overview materials on **S3 Data Lakehouse** and the **Medallion architecture (Bronze / Silver / Gold)** | 11/06/2026 | 11/06/2026 | <https://cloudjourney.awsfcaj.com/6-dataandanalytic/> <br> <https://skillbuilder.aws/> |
 
 ### Week 5 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Completed **AWS Cloud Quest: Cloud Practitioner** and earned the Credly Training Badge on `11/05/2026`.
+* Maintained consistent activity streaks and earned community badges on **AWS Builder Center**.
+* Understood the fundamentals of Serverless Data Lakehouse and Bronze / Silver / Gold data layering on Amazon S3.

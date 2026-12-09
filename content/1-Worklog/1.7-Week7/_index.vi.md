@@ -1,59 +1,30 @@
 ---
 title: "Worklog Tuần 7"
-date: 2024-01-01
+date: 2026-11-16
 weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 7:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Ôn tập 6 trụ cột của **AWS Well-Architected Framework**, đặc biệt là **Security** và **Cost Optimization** cho hệ thống Serverless.
+* Thực hành vẽ sơ đồ kiến trúc AWS chuẩn bằng **draw.io** với bộ AWS Architecture Icons.
+* Tìm hiểu **Terraform IaC** cơ bản, chọn chủ đề blog kỹ thuật và tham gia sự kiện cộng đồng ngày 21/11.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Nghiên cứu tổng quan **AWS Well-Architected Framework** và 6 trụ cột thiết kế hệ thống trên Cloud <br> - Tìm hiểu các mẫu kiến trúc Serverless giúp giảm chi phí vận hành và tự động mở rộng theo tải | 16/11/2026 | 16/11/2026 | <https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html> |
+| 3 | - Đi sâu vào trụ cột **Security** và **Cost Optimization** trong AWS Well-Architected Framework: <br>&emsp; + Nguyên tắc phân quyền tối thiểu (Least Privilege) với IAM User/Role và quản lý bí mật qua SSM Parameter Store <br>&emsp; + Tối ưu chi phí dịch vụ Serverless trong hạn mức AWS Free Tier | 17/11/2026 | 17/11/2026 | <https://docs.aws.amazon.com/wellarchitected/latest/framework/security.html> <br> <https://docs.aws.amazon.com/wellarchitected/latest/framework/cost-optimization.html> |
+| 4 | - Thực hành vẽ sơ đồ kiến trúc hệ thống trên **draw.io** sử dụng bộ **AWS Architecture Icons** chuẩn <br> - Luyện tập biểu diễn luồng xử lý dữ liệu hướng sự kiện: EventBridge Scheduler → Lambda → SSM / SQS (+ DLQ) → Amazon S3 | 18/11/2026 | 18/11/2026 | <https://app.diagrams.net/> <br> <https://aws.amazon.com/architecture/icons/> |
+| 5 | - Học **Terraform IaC** cơ bản cho AWS: cấu hình `provider "aws"`, `aws_s3_bucket`, variables/outputs và quy tắc `.gitignore` cho `.terraform/` và `*.tfstate` | 19/11/2026 | 19/11/2026 | <https://developer.hashicorp.com/terraform/tutorials/aws-get-started> |
+| 6 | - Chọn chủ đề bài blog kỹ thuật về **AWS IAM Role, STS AssumeRole & phòng chống lỗ hổng Confused Deputy** <br> - Tổng hợp tài liệu tham chiếu chính thức từ AWS IAM User Guide và AWS STS API Reference | 20/11/2026 | 20/11/2026 | <https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_manage-assume.html> <br> <https://docs.aws.amazon.com/IAM/latest/UserGuide/confused-deputy.html> |
+| 7 | - Tham dự sự kiện cộng đồng AWS/FCAJ tại văn phòng Bitexco (ngày 21/11/2026): nghe chia sẻ kinh nghiệm thực tế và trao đổi cùng các nhóm thực tập sinh khác | 21/11/2026 | 21/11/2026 | <https://hcm-rules.awsfcaj.com/> |
 
 ### Kết quả đạt được tuần 7:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Nắm vững các nguyên tắc bảo mật (Least Privilege, quản lý secret) và tối ưu chi phí theo AWS Well-Architected Framework.
+* Thực hành thành thạo việc vẽ sơ đồ kiến trúc AWS trên draw.io bằng bộ AWS Architecture Icons chuẩn.
+* Nắm được cấu trúc file Terraform cơ bản để chuẩn bị triển khai hạ tầng S3, EventBridge, Lambda và SQS bằng mã nguồn.
+* Chốt xong chủ đề cùng nguồn tài liệu AWS Docs cho bài blog và tham dự sự kiện cộng đồng ngày 21/11 để giao lưu, trao đổi kinh nghiệm chuẩn bị Workshop cùng các nhóm khác.

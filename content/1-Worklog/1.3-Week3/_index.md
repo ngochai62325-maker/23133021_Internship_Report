@@ -1,57 +1,29 @@
 ---
 title: "Week 3 Worklog"
-date: 2024-01-01
+date: 2026-10-19
 weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 3 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Complete **Module 2 – Compute in the Cloud** (EC2 Pricing, Auto Scaling, Elastic Load Balancing, Messaging & Queuing).
+* Set up cost alerts using **AWS Budgets** and study **AWS Support** plans and SLA tiers.
+* Master **AWS IAM** access management and using IAM Roles instead of static Access Keys.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 2 | - Continued **Module 2 – Compute in the Cloud** on Skill Builder: <br>&emsp; + EC2 Pricing models (On-Demand, Reserved, Spot, Savings Plans) <br>&emsp; + Scaling Amazon EC2 & Directing Traffic with Elastic Load Balancing (ELB) | 10/19/2026 | 10/19/2026 | <https://skillbuilder.aws/> <br> <https://000004.awsfcaj.com> |
+| 3 | - Completed **Messaging and Queuing** (SQS, SNS) and the Module 2 Assessment <br> - **Practice:** Completed **Scaling Applications with EC2 Auto Scaling** lab (Launch Template, Auto Scaling Group) and cleaned up resources afterward | 10/20/2026 | 10/20/2026 | <https://000006.awsfcaj.com> <br> <https://skillbuilder.aws/> |
+| 4 | - Studied and practiced **Managing Costs with AWS Budgets** <br> - Configured email notifications for Free Tier / Zero-Spend budget thresholds at 80% and 100% | 10/21/2026 | 10/21/2026 | <https://000007.awsfcaj.com> |
+| 5 | - Studied **Getting Help with AWS Support**: <br>&emsp; + Built a comparison table for Basic, Business Support+, Enterprise Support, and Unified Operations (including severity response SLAs) <br>&emsp; + Reviewed the 3 Support Request types (Account & Billing, Service Limit Increase, Technical) and AWS Trusted Advisor checks | 10/22/2026 | 10/22/2026 | <https://000009.awsfcaj.com> |
+| 6 | - Studied and practiced **Access Management with AWS IAM**: <br>&emsp; + Created IAM Users, Groups, and Least-Privilege Policies for daily work instead of root <br>&emsp; + Practiced **IAM Roles for EC2** so instances access S3 without storing static credentials | 10/23/2026 | 10/23/2026 | <https://000002.awsfcaj.com> <br> <https://000048.awsfcaj.com> |
 
 ### Week 3 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Finished Module 2 – Compute in the Cloud and passed the module assessment on AWS Skill Builder.
+* Configured AWS Budgets alerts to monitor Free Tier usage and prevent unexpected charges.
+* Summarized AWS Support tiers, severity SLAs, and when to open each type of support case.
+* Practiced Least Privilege IAM configuration and attaching IAM Roles to EC2 instances.

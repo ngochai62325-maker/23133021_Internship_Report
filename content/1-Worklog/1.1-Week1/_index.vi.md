@@ -1,59 +1,30 @@
 ---
 title: "Worklog Tuần 1"
-date: 2024-01-01
+date: 2026-10-05
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 1:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Lên văn phòng AWS Việt Nam buổi đầu tiên tham dự **AWS Cloud and AI Day** (29/09) và buổi **Fireside chat with Dr. Werner Vogels** (02/10), nắm rõ nội quy văn phòng và quy định nộp báo cáo của chương trình **First Cloud AI Journey (FCAJ)**.
+* Tạo tài khoản AWS Free Tier, tài khoản AWS Builder Center và bật các lớp bảo mật cơ bản.
+* Cài đặt AWS CLI, dựng môi trường Hugo chạy báo cáo cá nhân tại local và học tổng quan về điện toán đám mây.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 3 *(khởi đầu)* | - Lên văn phòng AWS Việt Nam (tòa nhà Bitexco) buổi đầu tiên để tham dự **AWS Cloud and AI Day** — sự kiện thường niên lớn nhất năm của AWS <br> - Làm quen với không gian làm việc tại AWS, giao lưu cùng các anh chị và các bạn thực tập sinh, lắng nghe các chia sẻ về Cloud và AI | 29/09/2026 | 29/09/2026 | <https://hcm-rules.awsfcaj.com/> |
+| 6 | - Tham dự buổi **Fireside chat with Dr. Werner Vogels** tại văn phòng AWS Việt Nam (tòa nhà Bitexco) <br> - Làm quen với các bạn thực tập sinh cùng đợt và nghe chia sẻ định hướng chương trình | 02/10/2026 | 02/10/2026 | <https://hcm-rules.awsfcaj.com/> |
+| 2 | - Đọc kỹ nội quy văn phòng (check-in/out Portal, trang phục, giờ giấc) và quy định chấm điểm Worklog, Blog, Workshop <br> - Tạo tài khoản AWS Free Tier và kiểm tra thông tin billing ban đầu <br> - Học **Module 1 – Khái niệm cơ bản về điện toán đám mây** (Cloud Computing, Shared Responsibility Model) | 05/10/2026 | 05/10/2026 | <https://hcm-rules.awsfcaj.com/> <br> <https://000001.awsfcaj.com> <br> <https://skillbuilder.aws/> |
+| 3 | - Tạo tài khoản **AWS Builder Center**, làm quen giao diện và hoàn thành các nhiệm vụ khởi đầu (nhận Hello World badge) <br> - Bật MFA cho tài khoản root và làm quen thanh tìm kiếm dịch vụ trên AWS Management Console | 06/10/2026 | 06/10/2026 | <https://builder.aws.com/> <br> <https://000001.awsfcaj.com> |
+| 4 | - Cài đặt **AWS CLI v2** trên Windows và cấu hình credentials mặc định (`aws configure`) <br> - Thử chạy các lệnh cơ bản (`aws sts get-caller-identity`, `aws ec2 describe-regions`) để xác nhận kết nối từ máy local | 07/10/2026 | 07/10/2026 | <https://000011.awsfcaj.com> |
+| 5 - 6 | - Clone repository mẫu `fcj-workshop-template`, cài đặt Hugo extended trên Windows để chạy thử trang báo cáo tại local <br> - Tìm hiểu tổng quan các nhóm dịch vụ chính trên Cloud Journey: Compute, Storage, Networking, Database <br> - Rà soát cấu trúc 7 mục của báo cáo thực tập để lên kế hoạch ghi chú Worklog hằng ngày | 08/10/2026 | 09/10/2026 | <https://cloudjourney.awsfcaj.com/> <br> <https://github.com/thienluhoan/fcj-workshop-template> |
 
 ### Kết quả đạt được tuần 1:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Tham dự đầy đủ hai hoạt động mở đầu tại văn phòng Bitexco (**AWS Cloud and AI Day** ngày 29/09 và **Fireside chat with Dr. Werner Vogels** ngày 02/10), làm quen môi trường AWS và nắm rõ quy trình check-in/check-out cũng như các mốc đánh giá Worklog, Blog, Event, Workshop của FCAJ.
+* Khởi tạo thành công tài khoản AWS Free Tier có bật MFA và tài khoản AWS Builder Center.
+* Cài đặt và kiểm tra kết nối thành công AWS CLI từ máy cá nhân.
+* Chạy được site báo cáo Hugo tại local và hoàn thành phần tổng quan Module 1 về Cloud Computing.

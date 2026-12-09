@@ -1,59 +1,29 @@
 ---
 title: "Worklog Tuần 8"
-date: 2024-01-01
+date: 2026-11-23
 weight: 8
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 8:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Nghiên cứu sâu cơ chế **Trust Policy vs. Permissions Policy** trong `sts:AssumeRole` (Same-account và Cross-account).
+* Phân tích 2 kịch bản lỗ hổng **Confused Deputy** và viết hoàn chỉnh bản thảo bài blog kỹ thuật.
+* Thiết kế sơ đồ minh họa Cross-Account `AssumeRole` trên draw.io và cùng nhóm chốt cấu trúc repository dự án.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Nghiên cứu chi tiết cách AWS đánh giá quyền khi gọi `sts:AssumeRole`: <br>&emsp; + Trường hợp Same-account (chỉ định ARN cụ thể so với khai báo `root` + `aws:PrincipalArn`) <br>&emsp; + Trường hợp Cross-account bắt buộc thỏa mãn cả identity policy bên gọi lẫn Trust Policy bên đích | 23/11/2026 | 23/11/2026 | <https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_manage-assume.html> <br> <https://docs.aws.amazon.com/STS/latest/APIReference/API_AssumeRole.html> |
+| 3 | - Phân tích 2 kịch bản lỗ hổng **Confused Deputy**: <br>&emsp; + Bên thứ ba (Third-Party SaaS) và lý do `sts:ExternalId` không phải bí mật nhưng vẫn chặn được giả mạo <br>&emsp; + Dịch vụ AWS (Service Principal) và cách ràng buộc bằng `aws:SourceArn`, `aws:SourceAccount` <br> - Lên dàn ý chi tiết cho bài viết chia sẻ trên AWS Study Group | 24/11/2026 | 24/11/2026 | <https://docs.aws.amazon.com/IAM/latest/UserGuide/confused-deputy.html> <br> <https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_common-scenarios_third-party.html> |
+| 4 | - Viết bản nháp hoàn chỉnh cho bài blog kỹ thuật <br> - Bổ sung các đoạn JSON Condition minh họa và kiểm tra lại từng câu chữ đối chiếu với tài liệu AWS Docs | 25/11/2026 | 25/11/2026 | <https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_common-scenarios_third-party.html> |
+| 5 | - Thiết kế sơ đồ minh họa luồng Cross-Account `AssumeRole` trên **draw.io**, chỉnh sửa lại bố cục các mũi tên để thể hiện rõ bước gọi STS và nhận bộ temporary credentials | 26/11/2026 | 26/11/2026 | <https://app.diagrams.net/> |
+| 6 | - Rà soát và hoàn thiện bản thảo bài blog kỹ thuật cùng sơ đồ kiến trúc minh họa <br> - Họp nhóm thống nhất cấu trúc thư mục dự án, quy tắc `.gitignore` và nhánh làm việc để chuẩn bị khởi tạo GitHub repository <br> - Nhận mốc **$20 AWS Credit** từ chương trình AWS Builder Center | 27/11/2026 | 27/11/2026 | <https://docs.github.com/en/get-started/using-git/about-git> |
 
 ### Kết quả đạt được tuần 8:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Hoàn thành bản thảo bài blog kỹ thuật về **AWS IAM Role, STS AssumeRole & Confused Deputy** bám sát AWS Docs.
+* Hoàn thiện bản vẽ sơ đồ kiến trúc minh họa luồng Cross-Account `AssumeRole` trên draw.io.
+* Thống nhất xong cấu trúc thư mục và quy ước làm việc trên Git cho repository dự án của nhóm.
+* Nhận mốc **$20 AWS Credit** (`27/11/2026`) phục vụ triển khai và kiểm thử tài nguyên trên AWS.

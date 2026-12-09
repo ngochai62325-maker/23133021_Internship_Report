@@ -1,59 +1,28 @@
 ---
 title: "Worklog Tuần 5"
-date: 2024-01-01
+date: 2026-11-02
 weight: 5
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 5:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Hoàn thành toàn bộ chuỗi bài thực hành và nhận badge **AWS Cloud Quest: Cloud Practitioner**.
+* Duy trì chuỗi hoạt động và tích lũy các badge cộng đồng trên **AWS Builder Center**.
+* Chuyển hướng nghiên cứu sang mảng **Data & Analytics / Serverless** để chuẩn bị cho đề tài Workshop cuối khóa.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Tiếp tục các nhiệm vụ trong **AWS Cloud Quest: Cloud Practitioner** (Security, Databases in Practice, Auto Scaling) <br> - Ghi chú lại các lỗi hay gặp khi chỉnh Security Group outbound/inbound và IAM Policy trong lab | 02/11/2026 | 02/11/2026 | <https://skillbuilder.aws/> |
+| 3 | - Hoàn thành các bài lab còn lại của Cloud Quest (NoSQL Database, Connecting VPCs, File Systems & Monitoring) <br> - Ôn lại toàn bộ kiến thức nền tảng trước khi làm bài đánh giá cuối | 03/11/2026 | 03/11/2026 | <https://skillbuilder.aws/> |
+| 4 | - Duy trì chuỗi hoạt động trên **AWS Builder Center** (đạt các badge cộng đồng 7 ngày, 30 ngày) | 04/11/2026 | 04/11/2026 | <https://builder.aws.com/> |
+| 5 | - Hoàn thành bài đánh giá cuối và đạt chứng nhận **AWS Cloud Quest: Cloud Practitioner – Training Badge** trên Credly (cấp ngày 05/11/2026) | 05/11/2026 | 05/11/2026 | <https://www.credly.com/badges/1ca5e70e-210c-4c12-88b9-279f24cce92e/public_url> |
+| 6 | - Bắt đầu tìm hiểu chuyên đề **Data & Analytics** trên Cloud Journey và AWS Skill Builder <br> - Đọc tổng quan về kiến trúc **Data Lakehouse** trên S3 và mô hình phân tầng dữ liệu **Medallion (Bronze / Silver / Gold)** | 06/11/2026 | 06/11/2026 | <https://cloudjourney.awsfcaj.com/6-dataandanalytic/> <br> <https://skillbuilder.aws/> |
 
 ### Kết quả đạt được tuần 5:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Hoàn thành 100% chương trình **AWS Cloud Quest: Cloud Practitioner** và nhận Training Badge trên Credly ngày `05/11/2026`.
+* Duy trì đều đặn chuỗi hoạt động và đạt các badge cộng đồng trên **AWS Builder Center**.
+* Nắm được khái niệm tổng quan về kiến trúc Serverless Data Lakehouse và cách tách lớp dữ liệu Bronze – Silver – Gold trên Amazon S3.

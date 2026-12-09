@@ -1,44 +1,67 @@
 ---
 title: "Events Participated"
-date: 2024-01-01
+date: 2026-09-29
 weight: 4
 chapter: false
 pre: " <b> 4. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** for your report, including this warning.
-{{% /notice %}}
+During my **First Cloud AI Journey (FCAJ)** internship, I attended **4 community and technical events** at the AWS Vietnam office (Bitexco Financial Tower). Below is a summary of each event, photos from my attendance, and links to my detailed takeaways.
 
-> In this section, you should list and describe in detail the events you have participated in during your internship or work experience.  
-> 
-> Each event should be presented in the format Event 1, Event 2, Event 3…, along with the following details:
-> * Event name
-> * Date and time
-> * Location (if applicable)
-> * Your role in the event (attendee, event support, speaker, etc.)
-> * A brief description of the event’s content and main activities
-> * Outcomes or value gained (lessons learned, new skills, contribution to the team/project)
-> * This listing helps demonstrate your actual participation as well as the soft skills and experience you have gained from each event.
+### [Event 1: AWS Cloud & AI Day Hanoi – Watch Party](4.1-event1/)
+&emsp;**Event Name:** AWS Cloud & AI Day Hanoi – Watch Party
 
-During my internship, I participated in two events. Each one was a memorable experience that provided new, interesting, and useful knowledge, along with gifts and wonderful moments.
+&emsp;**Date:** Tuesday, September 29, 2026 (09:00 – 17:00)
 
-### [Event 1](4.1-Event1/)  
-&emsp;**Event Name:** GenAI-powered App-DB Modernization workshop  
+&emsp;**Location:** 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City
 
-&emsp;**Date & Time:** 09:00, August 13, 2025  
+&emsp;**Role:** Attendee
 
-&emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
+&emsp;**Summary:** Joined the Watch Party streaming keynotes and technical tracks from AWS Cloud & AI Day Hanoi on `Agentic AI`, `AI-Driven Development Lifecycle (AI-DLC)`, `MCP Server`, and proactive application security.
 
-&emsp;**Role:** Attendee  
+![AWS Cloud & AI Day Hanoi – Watch Party](/images/4-Event/event-2026-09-29.jpg)
 
 ---
 
-### [Event 2](4.2-Event2/)  
-&emsp;**Event Name:** GenAI-powered App-DB Modernization workshop  
+### [Event 2: Fireside Chat with Dr. Werner Vogels: Navigating the Future of Cloud & AI in Vietnam](4.2-event2/)
+&emsp;**Event Name:** Fireside Chat with Dr. Werner Vogels: Navigating the Future of Cloud & AI in Vietnam
 
-&emsp;**Date & Time:** 09:00, August 13, 2025  
+&emsp;**Date:** Friday, October 2, 2026
 
-&emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
+&emsp;**Location:** 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City
 
-&emsp;**Role:** Attendee  
+&emsp;**Role:** Attendee
+
+&emsp;**Summary:** Listened to **Dr. Werner Vogels** (VP & CTO, Amazon) discuss distributed systems design, the origin story of **Dynamo**, problem-first engineering thinking, and developer accountability in the AI era.
+
+![Fireside Chat with Dr. Werner Vogels](/images/4-Event/event1-2026-10-02.jpg)
+
+---
+
+### [Event 3: First Cloud AI Journey: Community Day (FCAJ Community Day)](4.3-event3/)
+&emsp;**Event Name:** First Cloud AI Journey: Community Day (FCAJ Community Day)
+
+&emsp;**Date:** Saturday, October 31, 2026 (08:30 – 12:30)
+
+&emsp;**Location:** 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City
+
+&emsp;**Role:** Attendee
+
+&emsp;**Summary:** Hands-on community sessions covering student AWS learning roadmaps, `Agentic AI` in software factories, Serverless architectures (`AWS Lambda`, `Amazon SQS`, `Amazon EventBridge`), and open-source contribution habits.
+
+![First Cloud AI Journey: Community Day](/images/4-Event/event2-2026-10-31.jpg)
+
+---
+
+### [Event 4: AWS Student Community Day Vietnam 2026](4.4-event4/)
+&emsp;**Event Name:** AWS Student Community Day Vietnam 2026
+
+&emsp;**Date:** Saturday, November 21, 2026
+
+&emsp;**Location:** 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City
+
+&emsp;**Role:** Attendee
+
+&emsp;**Summary:** Student-led AWS conference featuring technical sessions on Cloud architecture and Generative AI, Student Builder journeys, and a closing trivia mini-game.
+
+![AWS Student Community Day Vietnam 2026](/images/4-Event/event3-2026-11-21.jpg)

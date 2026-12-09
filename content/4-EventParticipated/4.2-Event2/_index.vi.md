@@ -1,125 +1,45 @@
 ---
 title: "Event 2"
-date: 2024-01-01
-weight: 1
+date: 2026-10-02
+weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+# Fireside Chat with Dr. Werner Vogels: Navigating the Future of Cloud & AI in Vietnam
 
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+### Thông tin chung
 
-### Mục Đích Của Sự Kiện
+* **Thời gian:** Thứ Sáu, ngày 02/10/2026
+* **Địa điểm:** Tầng 26, tòa nhà Bitexco Financial Tower, số 02 đường Hải Triều, phường Sài Gòn, TP. Hồ Chí Minh
+* **Vai trò tham gia:** Người tham dự
+* **Diễn giả & Điều phối:**
+  * **Dr. Werner Vogels** – Vice President & Chief Technology Officer (CTO), Amazon
+  * **Nguyễn Gia Hưng** – Solutions Architect Manager, AWS Vietnam
+  * **Mỹ Nguyễn** – Sr. Prototyping Architect, AWS Vietnam
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+### Nội dung chính tiếp thu
 
-### Danh Sách Diễn Giả
+#### 1. Thiết kế hệ thống ở quy mô lớn & Câu chuyện ra đời **Dynamo**
+* **Dr. Werner Vogels** chia sẻ lại sự cố sập cụm cơ sở dữ liệu lớn của Amazon trong mùa mua sắm cao điểm hơn hai thập kỷ trước. Từ việc phân tích lại các mẫu truy cập thực tế, đội ngũ nhận ra khoảng 70% tác vụ chỉ là tra cứu key-value đơn giản, 20% thao tác trên một bảng đơn lẻ và chỉ khoảng 10% thực sự cần tính năng quan hệ phức tạp.
+* Phát hiện đó đã thúc đẩy sự ra đời của kiến trúc lưu trữ phân tán **Dynamo** và đặt nền móng cho **Amazon DynamoDB** sau này, một minh chứng rõ ràng rằng kiến trúc dữ liệu phải xuất phát từ đặc thù truy cập (access pattern) thực tế chứ không nên mặc định dồn mọi thứ vào một loại cơ sở dữ liệu duy nhất.
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+#### 2. Tư duy hệ thống và kỹ năng giao tiếp của kỹ sư hiện đại
+* Phá bỏ định kiến về người lập trình viên chỉ làm việc tách biệt với màn hình, **Dr. Werner Vogels** nhấn mạnh hai năng lực cốt lõi là tư duy hệ thống và giao tiếp.
+* Khách hàng hay các bên liên quan thường mang đến một "giải pháp đóng gói sẵn" (ví dụ: *"chúng ta cần dùng AI cho việc này"*). Nhiệm vụ thực sự của một kỹ sư giỏi là đặt câu hỏi đào sâu để tìm ra vấn đề gốc rễ cần giải quyết trước khi chọn công nghệ.
 
-### Nội Dung Nổi Bật
+#### 3. AI sinh mã nguồn & Trách nhiệm của kỹ sư
+* Đề cập đến làn sóng AI tạo sinh và `Agentic AI`, ông ví các công cụ sinh mã hiện nay giống như một trình biên dịch ngôn ngữ tự nhiên chưa hoàn toàn chính xác: chúng rút ngắn đáng kể thời gian dựng mẫu thử (prototyping), nhưng người kỹ sư vẫn chịu trách nhiệm hoàn toàn về chất lượng, các trường hợp biên, bảo mật và độ tin cậy khi đưa hệ thống vào vận hành.
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+#### 4. Cơ hội công nghệ tại Việt Nam
+* Trong phần trao đổi cùng cộng đồng, ông đánh giá cao tốc độ chuyển đổi số và lực lượng kỹ sư trẻ năng động tại Việt Nam, đồng thời khuyến khích sinh viên đầu tư nghiêm túc vào kiến thức nền tảng về hệ thống phân tán và điện toán đám mây.
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+### Hình ảnh tham dự
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+![Fireside Chat with Dr. Werner Vogels](/images/4-Event/event1-2026-10-02.jpg)
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+### Bài học rút ra
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
-
-#### Domain-Driven Design (DDD)
-
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
-
-#### Event-Driven Architecture
-
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
-
-#### Amazon Q Developer
-
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
-
-### Những Gì Học Được
-
-#### Tư Duy Thiết Kế
-
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
-
-#### Kiến Trúc Kỹ Thuật
-
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
-
-#### Chiến Lược Hiện Đại Hóa
-
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
-
-### Ứng Dụng Vào Công Việc
-
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
-
-### Trải nghiệm trong event
-
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
-
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
-
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
-
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
-
-#### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
-
-#### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
-
-#### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+* Với định hướng **Kỹ thuật Dữ liệu**, câu chuyện về **Dynamo** giúp mình ghi nhớ nguyên tắc: luôn phân tích khối lượng dữ liệu, tần suất đọc/ghi và nhu cầu truy vấn trước khi chọn dịch vụ lưu trữ hay xử lý trên AWS.
+* Khi mới bắt đầu hành trình thực tập tại FCAJ, việc nắm vững các thành phần nền tảng (`IAM`, `VPC`, `Compute`, `Storage`) và rèn kỹ năng đọc tài liệu chính thức quan trọng hơn nhiều so với việc chạy theo quá nhiều công cụ phức tạp cùng lúc.
+* Mình xem các công cụ AI hỗ trợ viết code hay cấu hình hạ tầng như bản nháp tăng tốc, luôn cần tự kiểm tra kỹ lưỡng và hiểu rõ từng dòng trước khi triển khai.
