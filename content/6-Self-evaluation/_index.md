@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-During my 12-week **First Cloud AI Journey (FCAJ)** internship at **Amazon Web Services Viet Nam Company Limited** from **01/10/2026 to 01/01/2027**, I had the opportunity to build a solid foundation in cloud computing and apply it directly to real-world scenarios. From learning core AWS services and earning the **AWS Cloud Quest: Cloud Practitioner** badge to attending community events at the Bitexco office and writing a **technical blog** post on **AWS IAM Role & STS AssumeRole**, each milestone helped me develop a more structured engineering mindset.
+During my 12-week **First Cloud AI Journey (FCAJ)** internship at **Amazon Web Services Viet Nam Company Limited** from **October 1, 2026 to January 1, 2027**, I had the opportunity to build a solid foundation in cloud computing and apply it directly to real-world scenarios. From learning core AWS services and earning the **AWS Cloud Quest: Cloud Practitioner** badge to attending community events at the Bitexco office and writing a **technical blog** post on **AWS IAM Role & STS AssumeRole**, each milestone helped me develop a more structured engineering mindset.
 
 Alongside individual learning, I collaborated with my 4-member team to build the **Serverless Urban Air Quality (AQI) & Weather Data Lakehouse on AWS**, where I owned the **Ingestion & Bronze layer** (covering Historical Batch, Hourly Pipeline, and Terraform IaC provisioning). Through this work, I significantly improved my skills in Cloud & Serverless Data Engineering architecture, Infrastructure as Code (Terraform), input data quality auditing, cost and security management (least-privilege access and proactive resource clean-up), bilingual technical documentation, and teamwork.
 

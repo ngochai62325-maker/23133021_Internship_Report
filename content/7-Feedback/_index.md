@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 7. </b> "
 ---
 
-Wrapping up my 12-week internship in the **First Cloud AI Journey (FCAJ)** program at **Amazon Web Services Viet Nam Company Limited** (**01/10/2026 – 01/01/2027**), I would like to express my sincere gratitude to the mentors, admin team, and FCAJ community for creating such a valuable learning and hands-on environment. Below are my personal reflections and constructive feedback to help the program continue growing for future cohorts.
+Wrapping up my 12-week internship in the **First Cloud AI Journey (FCAJ)** program at **Amazon Web Services Viet Nam Company Limited** (**October 1, 2026 – January 1, 2027**), I would like to express my sincere gratitude to the mentors, admin team, and FCAJ community for creating such a valuable learning and hands-on environment. Below are my personal reflections and constructive feedback to help the program continue growing for future cohorts.
 
 ### Overall Evaluation
 
