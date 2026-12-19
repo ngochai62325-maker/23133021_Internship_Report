@@ -19,7 +19,7 @@ Amazon Athena đọc trực tiếp các tệp Parquet trên Amazon S3 nhưng c�
 ## 2. Khởi tạo cơ sở dữ liệu và 4 bảng External Table nguồn
 
 {{% notice info %}}
-**External Table & Partition Projection là gì?** External Table trong Amazon Athena chỉ lưu cấu trúc cột (metadata) trỏ tới các tệp trên S3 mà không sao chép dữ liệu, giúp tiết kiệm chi phí lưu trữ. Thay vì phải chạy AWS Glue Crawler (tính phí DPU mỗi lần quét thư mục phân vùng), **Partition Projection** cho phép Athena tự suy luận đường dẫn city=/date= theo quy tắc định sẵn, vừa nhanh vừa hoàn toàn miễn phí.
+**External Table & Partition Projection là gì?** External Table trong Amazon Athena chỉ lưu cấu trúc cột (metadata) trỏ tới các tệp trên S3 mà không sao chép dữ liệu, giúp tiết kiệm chi phí lưu trữ. Thay vì phải chạy AWS Glue Crawler (tính phí DPU mỗi lần quét thư mục phân vùng), **Partition Projection** cho phép Athena tự suy luận đường dẫn `city=<city>/date=<date>` theo quy tắc định sẵn, vừa nhanh vừa hoàn toàn miễn phí.
 {{% /notice %}}
 
 1. Quay lại tab **Editor** trên Amazon Athena và khởi tạo cơ sở dữ liệu logic **urban_aqi_lakehouse**.

@@ -19,7 +19,7 @@ Amazon Athena queries Parquet files directly on Amazon S3 without storing data i
 ## 2. Create the Database and Source External Tables
 
 {{% notice info %}}
-**What are External Tables & Partition Projection?** An External Table in Amazon Athena stores only table metadata pointing to existing S3 files without duplicating data. Instead of running an AWS Glue Crawler (which incurs DPU charges on every scan), **Partition Projection** lets Athena compute city=/date= folder paths automatically from predefined rules—faster and completely free.
+**What are External Tables & Partition Projection?** An External Table in Amazon Athena stores only table metadata pointing to existing S3 files without duplicating data. Instead of running an AWS Glue Crawler (which incurs DPU charges on every scan), **Partition Projection** lets Athena compute `city=<city>/date=<date>` folder paths automatically from predefined rules—faster and completely free.
 {{% /notice %}}
 
 1. Open the **Editor** tab in Amazon Athena and create the logical database **urban_aqi_lakehouse**.

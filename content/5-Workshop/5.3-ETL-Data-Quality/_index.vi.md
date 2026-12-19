@@ -13,7 +13,7 @@ Trong phần này, bạn sẽ làm sạch dữ liệu chất lượng không kh�
 ![Tổng quan Lambda ETL worker nhận dữ liệu từ Amazon SQS](/images/5-Workshop/5.3-ETL-Data-Quality/overview.png)
 #### Nội dung
 
-- [Chuẩn bị môi trường](5.3.1-Environment-Setup/)
-- [Xử lý dữ liệu lịch sử](5.3.2-Historical-Processing/)
-- [Triển khai ETL theo giờ](5.3.3-Hourly-ETL/)
-- [Kiểm thử và xác minh kết quả](5.3.4-Testing-Validation/)
+- [Chuẩn bị môi trường](5.3.1-environment-setup/)
+- [Xử lý dữ liệu lịch sử](5.3.2-historical-processing/)
+- [Triển khai ETL theo giờ](5.3.3-hourly-etl/)
+- [Kiểm thử và xác minh kết quả](5.3.4-testing-validation/)

@@ -14,7 +14,7 @@ In this section, you will clean air quality data, join weather data, and calcula
 
 #### Contents
 
-- [Environment Setup](5.3.1-Environment-Setup/)
-- [Historical Data Processing](5.3.2-Historical-Processing/)
-- [Hourly ETL Deployment](5.3.3-Hourly-ETL/)
-- [Testing and Result Verification](5.3.4-Testing-Validation/)
+- [Environment Setup](5.3.1-environment-setup/)
+- [Historical Data Processing](5.3.2-historical-processing/)
+- [Hourly ETL Deployment](5.3.3-hourly-etl/)
+- [Testing and Result Verification](5.3.4-testing-validation/)
